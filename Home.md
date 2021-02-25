@@ -1,5 +1,5 @@
 #### What is this program?
-This is a command line interface program that saves web pages content in .txt format.
+This is a python script (CLI) that saves web pages content in .txt format.
 
 
 #### Any prerequisit ?
