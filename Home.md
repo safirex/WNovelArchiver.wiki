@@ -2,7 +2,7 @@
 This is a python script (CLI) that saves web pages content in .txt format.
 
 
-#### Any prerequisit ?
+#### Any prerequisites ?
 have python and the different libraries used installed
 
 #### how do i download a novel
@@ -21,5 +21,5 @@ Wait till it's finished.
 
 
 #### how to update
-oen the os command line console, and type "python archive_updater.py u".   
+open the os command line console, and type "python archive_updater.py u".   
 It will update every novel folder in the novel_list folder.
