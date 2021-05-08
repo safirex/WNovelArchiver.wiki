@@ -6,6 +6,9 @@ This is a python script (CLI) that saves web pages content in .txt format.
 have python and the different libraries used installed
 
 #### how do i download a novel
+[same process but in video](https://youtu.be/vCXrxTG8RJQ)
+
+
 to download, 2 things to do:
 * add the novel to the input file
 * execute the download function of the program
