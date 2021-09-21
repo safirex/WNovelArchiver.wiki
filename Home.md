@@ -3,14 +3,14 @@ This is a python script (CLI) that saves web pages content in .txt format.
 
 
 #### Any prerequisites ?
-have python and the different libraries used installed
+have python and the different libraries used installed.
+they can be downloaded with `pip install -r requirements.txt`
 
 #### how do i download a novel
 [same process but in video](https://youtu.be/vCXrxTG8RJQ)
 
 
 to download, 3 things to do:
-* add the packages used to python with `pip install -r requirements.txt`
 * add the novel to the input file
 * execute the download function of the program
 
