@@ -9,7 +9,8 @@ have python and the different libraries used installed
 [same process but in video](https://youtu.be/vCXrxTG8RJQ)
 
 
-to download, 2 things to do:
+to download, 3 things to do:
+* add the packages used to python (`pip install -r requirements.txt`)
 * add the novel to the input file
 * execute the download function of the program
 
