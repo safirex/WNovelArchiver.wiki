@@ -10,7 +10,7 @@ have python and the different libraries used installed
 
 
 to download, 3 things to do:
-* add the packages used to python (`pip install -r requirements.txt`)
+* add the packages used to python with `pip install -r requirements.txt`
 * add the novel to the input file
 * execute the download function of the program
 
