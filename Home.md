@@ -18,7 +18,7 @@ For exemple we will take the syosetu novel with the url:https://ncode.syosetu.co
 In the input.txt, we will add "n1217et;".   
 If you want to, you can put the english name after the semi-colon (it will take the japanese name otherwise).   
 ![r](https://image.prntscr.com/image/8AY0wQWOQfqTNRfqg9Lejg.png)  
-Now that you've added the novel code input text, we havve to launch the script.   
+Now that you've added the novel code input text, we have to launch the script.   
 Launch your os command line console (go to the directory) and type "python archive_updater.py d"   
 Wait till it's finished.   
 
