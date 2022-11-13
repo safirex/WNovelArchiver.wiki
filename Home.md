@@ -10,7 +10,7 @@ they can be downloaded with `pip install -r requirements.txt`
 [same process but in video](https://youtu.be/vCXrxTG8RJQ)
 
 
-To download, 3 things to do:
+To download, 2 things to do:
 * Add the novel to the input file
 * Execute the download function of the program
 
